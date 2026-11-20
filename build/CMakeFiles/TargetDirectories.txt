@@ -1,0 +1,3 @@
+C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/FileViewer.dir
+C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/edit_cache.dir
+C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/rebuild_cache.dir

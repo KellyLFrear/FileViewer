@@ -1,0 +1,10 @@
+{
+    "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
+    "cmake.generator": "MinGW Makefiles",
+    "cmake.configureSettings": {
+        "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1510_64/bin/g++.exe",
+        "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe",
+        "CMAKE_PREFIX_PATH": "C:/Qt/6.12.0/mingw_64"
+    },
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools"
+}
