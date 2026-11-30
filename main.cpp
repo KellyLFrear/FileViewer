@@ -1,18 +1,32 @@
 #include <iostream>
 #include <QApplication>
 #include <QMainWindow>
+#include <QFile>
+#include <QDebug>
+
+#include "frontend/MainWindow.h"
 
 using namespace std;
 
 // Note: to open, we enter .\build\FileViewer.exe into Terminal!!
+// Sometimes I need to run this prior: $env:Path = "C:\Qt\6.12.0\mingw_64\bin;C:\Qt\Tools\mingw1510_64\bin;" + $env:Path
 
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
-    QMainWindow window;
-    window.setWindowTitle("FileViewer");
-    window.resize(800, 600);
+    // Loads Stylesheet
+    QFile styleFile("frontend/styles/mainwindow.qss");
+
+    if (styleFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        app.setStyleSheet(QString::fromUtf8(styleFile.readAll()));
+        styleFile.close();
+    }
+    else {
+        qWarning() << "Error: Unable To Load Stylesheet.";
+    }
+
+    MainWindow window;
     window.show();
 
     return app.exec();

@@ -5,7 +5,7 @@ events:
     kind: "message-v1"
     backtrace:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:205 (message)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       The system is: Windows - 10.0.26300 - AMD64
   -
@@ -14,10 +14,10 @@ events:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: C:/Qt/Tools/mingw1510_64/bin/g++.exe 
+      Compiler: c:/Qt/Tools/mingw1510_64/bin/g++.exe 
       Build flags: 
       Id flags:  
       
@@ -35,37 +35,43 @@ events:
     backtrace:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w"
-      binary: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w"
+      source: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx"
+      binary: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_FLAGS_DEBUG: "-DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g"
       CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
       CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/platforms;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/platforms"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "C:/Qt/6.12.0/mingw_64/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
     buildResult:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w'
+        Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx'
         
-        Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_e32bc/fast
-        C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_e32bc.dir\\build.make CMakeFiles/cmTC_e32bc.dir/build
-        mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w'
-        Building CXX object CMakeFiles/cmTC_e32bc.dir/CMakeCXXCompilerABI.cpp.obj
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_f9ac1/fast
+        C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_f9ac1.dir\\build.make CMakeFiles/cmTC_f9ac1.dir/build
+        mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx'
+        Building CXX object CMakeFiles/cmTC_f9ac1.dir/CMakeCXXCompilerABI.cpp.obj
+        c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp
         Using built-in specs.
-        COLLECT_GCC=C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe
+        COLLECT_GCC=c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe
         Target: x86_64-w64-mingw32
         Configured with: ../../../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https://github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe --with-boot-ldflags='-pipe -fno-ident -L/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/opt/lib -L/c/buildroot/prerequisites/x86_64-zlib-static/lib -L/c/buildroot/prerequisites/x86_64-w64-mingw32-static/lib  -Wl,--disable-dynamicbase -static-libstdc++ -static-libgcc'
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 15.1.0 (x86_64-posix-seh-rev0, Built by MinGW-Builds project) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_e32bc.dir\\'
-         C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/cc1plus.exe -quiet -v -iprefix C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/ -D_REENTRANT C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_e32bc.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\kelly\\AppData\\Local\\Temp\\cchue48w.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f9ac1.dir\\'
+         C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/cc1plus.exe -quiet -v -iprefix C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/ -D_REENTRANT C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_f9ac1.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\kelly\\AppData\\Local\\Temp\\ccDrKPEd.s
         GNU C++17 (x86_64-posix-seh-rev0, Built by MinGW-Builds project) version 15.1.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 15.1.0, GMP version 6.2.1, MPFR version 4.1.0, MPC version 1.2.1, isl version isl-0.27-GMP
         
@@ -88,19 +94,19 @@ events:
          C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/include
         End of search list.
         Compiler executable checksum: f95a6c2d814d248872e5c6e65b7eea79
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_e32bc.dir\\'
-         C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\kelly\\AppData\\Local\\Temp\\cchue48w.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f9ac1.dir\\'
+         C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\kelly\\AppData\\Local\\Temp\\ccDrKPEd.s
         GNU assembler version 2.44 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.44
         COMPILER_PATH=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/;C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_e32bc.exe
-        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_e32bc.dir\\link.txt --verbose=1
-        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_e32bc.dir/objects.a
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_e32bc.dir/objects.a @CMakeFiles\\cmTC_e32bc.dir\\objects1.rsp
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_e32bc.dir/objects.a -Wl,--no-whole-archive -o cmTC_e32bc.exe -Wl,--out-implib,libcmTC_e32bc.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_f9ac1.exe
+        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_f9ac1.dir\\link.txt --verbose=1
+        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_f9ac1.dir/objects.a
+        C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_f9ac1.dir/objects.a @CMakeFiles\\cmTC_f9ac1.dir\\objects1.rsp
+        c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_f9ac1.dir/objects.a -Wl,--no-whole-archive -o cmTC_f9ac1.exe -Wl,--out-implib,libcmTC_f9ac1.dll.a -Wl,--major-image-version,0,--minor-image-version,0
         Using built-in specs.
-        COLLECT_GCC=C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe
+        COLLECT_GCC=c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe
         COLLECT_LTO_WRAPPER=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe
         Target: x86_64-w64-mingw32
         Configured with: ../../../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https://github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe --with-boot-ldflags='-pipe -fno-ident -L/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/opt/lib -L/c/buildroot/prerequisites/x86_64-zlib-static/lib -L/c/buildroot/prerequisites/x86_64-w64-mingw32-static/lib  -Wl,--disable-dynamicbase -static-libstdc++ -static-libgcc'
@@ -109,13 +115,13 @@ events:
         gcc version 15.1.0 (x86_64-posix-seh-rev0, Built by MinGW-Builds project) 
         COMPILER_PATH=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/;C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/;C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e32bc.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_e32bc.'
-         C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/collect2.exe -plugin C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll -plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\cchO3jbQ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 -m i386pep -Bdynamic -o cmTC_e32bc.exe C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0 -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_e32bc.dir/objects.a --no-whole-archive --out-implib libcmTC_e32bc.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f9ac1.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_f9ac1.'
+         C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/collect2.exe -plugin C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll -plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\ccEX8mlp.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 -m i386pep -Bdynamic -o cmTC_f9ac1.exe C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0 -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_f9ac1.dir/objects.a --no-whole-archive --out-implib libcmTC_f9ac1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtend.o
         collect2 version 15.1.0
-        C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll -plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\cchO3jbQ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 -m i386pep -Bdynamic -o cmTC_e32bc.exe C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0 -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_e32bc.dir/objects.a --no-whole-archive --out-implib libcmTC_e32bc.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtend.o
+        C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll -plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\ccEX8mlp.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 -m i386pep -Bdynamic -o cmTC_f9ac1.exe C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0 -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_f9ac1.dir/objects.a --no-whole-archive --out-implib libcmTC_f9ac1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtend.o
         GNU ld (GNU Binutils) 2.44
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e32bc.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_e32bc.'
-        mingw32-make[1]: Leaving directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f9ac1.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_f9ac1.'
+        mingw32-make[1]: Leaving directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx'
         
       exitCode: 0
   -
@@ -123,7 +129,7 @@ events:
     backtrace:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       Parsed CXX implicit include dir info: rv=done
         found start of include info
@@ -149,27 +155,27 @@ events:
     backtrace:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w']
+        ignore line: [Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_e32bc/fast]
-        ignore line: [C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_e32bc.dir\\build.make CMakeFiles/cmTC_e32bc.dir/build]
-        ignore line: [mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-lea42w']
-        ignore line: [Building CXX object CMakeFiles/cmTC_e32bc.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_f9ac1/fast]
+        ignore line: [C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_f9ac1.dir\\build.make CMakeFiles/cmTC_f9ac1.dir/build]
+        ignore line: [mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-2h99cx']
+        ignore line: [Building CXX object CMakeFiles/cmTC_f9ac1.dir/CMakeCXXCompilerABI.cpp.obj]
+        ignore line: [c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe   -v -o CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe]
+        ignore line: [COLLECT_GCC=c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe]
         ignore line: [Target: x86_64-w64-mingw32]
         ignore line: [Configured with: ../../../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https://github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe --with-boot-ldflags='-pipe -fno-ident -L/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/opt/lib -L/c/buildroot/prerequisites/x86_64-zlib-static/lib -L/c/buildroot/prerequisites/x86_64-w64-mingw32-static/lib  -Wl,--disable-dynamicbase -static-libstdc++ -static-libgcc']
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 15.1.0 (x86_64-posix-seh-rev0  Built by MinGW-Builds project) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_e32bc.dir\\']
-        ignore line: [ C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/cc1plus.exe -quiet -v -iprefix C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/ -D_REENTRANT C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_e32bc.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\kelly\\AppData\\Local\\Temp\\cchue48w.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f9ac1.dir\\']
+        ignore line: [ C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/cc1plus.exe -quiet -v -iprefix C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/ -D_REENTRANT C:\\Qt\\Tools\\CMake_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_f9ac1.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=core2 -march=nocona -version -o C:\\Users\\kelly\\AppData\\Local\\Temp\\ccDrKPEd.s]
         ignore line: [GNU C++17 (x86_64-posix-seh-rev0  Built by MinGW-Builds project) version 15.1.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 15.1.0  GMP version 6.2.1  MPFR version 4.1.0  MPC version 1.2.1  isl version isl-0.27-GMP]
         ignore line: []
@@ -192,8 +198,8 @@ events:
         ignore line: [ C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: f95a6c2d814d248872e5c6e65b7eea79]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_e32bc.dir\\']
-        ignore line: [ C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\kelly\\AppData\\Local\\Temp\\cchue48w.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f9ac1.dir\\']
+        ignore line: [ C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\kelly\\AppData\\Local\\Temp\\ccDrKPEd.s]
         ignore line: [GNU assembler version 2.44 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.44]
         ignore line: [COMPILER_PATH=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/]
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/]
@@ -204,14 +210,14 @@ events:
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib/]
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_e32bc.dir\\CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_e32bc.exe]
-        ignore line: [C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_e32bc.dir\\link.txt --verbose=1]
-        ignore line: [C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_e32bc.dir/objects.a]
-        ignore line: [C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_e32bc.dir/objects.a @CMakeFiles\\cmTC_e32bc.dir\\objects1.rsp]
-        ignore line: [C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe  -v -Wl -v -Wl --whole-archive CMakeFiles\\cmTC_e32bc.dir/objects.a -Wl --no-whole-archive -o cmTC_e32bc.exe -Wl --out-implib libcmTC_e32bc.dll.a -Wl --major-image-version 0 --minor-image-version 0]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'CMakeFiles\\cmTC_f9ac1.dir\\CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_f9ac1.exe]
+        ignore line: [C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_f9ac1.dir\\link.txt --verbose=1]
+        ignore line: [C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_f9ac1.dir/objects.a]
+        ignore line: [C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_f9ac1.dir/objects.a @CMakeFiles\\cmTC_f9ac1.dir\\objects1.rsp]
+        ignore line: [c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe  -v -Wl -v -Wl --whole-archive CMakeFiles\\cmTC_f9ac1.dir/objects.a -Wl --no-whole-archive -o cmTC_f9ac1.exe -Wl --out-implib libcmTC_f9ac1.dll.a -Wl --major-image-version 0 --minor-image-version 0]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe]
+        ignore line: [COLLECT_GCC=c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe]
         ignore line: [Target: x86_64-w64-mingw32]
         ignore line: [Configured with: ../../../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https://github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe --with-boot-ldflags='-pipe -fno-ident -L/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/opt/lib -L/c/buildroot/prerequisites/x86_64-zlib-static/lib -L/c/buildroot/prerequisites/x86_64-w64-mingw32-static/lib  -Wl,--disable-dynamicbase -static-libstdc++ -static-libgcc']
@@ -227,13 +233,13 @@ events:
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib/]
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e32bc.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_e32bc.']
-        link line: [ C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/collect2.exe -plugin C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll -plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\cchO3jbQ.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 -m i386pep -Bdynamic -o cmTC_e32bc.exe C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0 -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_e32bc.dir/objects.a --no-whole-archive --out-implib libcmTC_e32bc.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f9ac1.exe' '-shared-libgcc' '-mtune=core2' '-march=nocona' '-dumpdir' 'cmTC_f9ac1.']
+        link line: [ C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/collect2.exe -plugin C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll -plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\ccEX8mlp.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-liconv -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 -m i386pep -Bdynamic -o cmTC_f9ac1.exe C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0 -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib -LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_f9ac1.dir/objects.a --no-whole-archive --out-implib libcmTC_f9ac1.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -liconv -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtend.o]
           arg [C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/liblto_plugin.dll] ==> ignore
           arg [-plugin-opt=C:/Qt/Tools/mingw1510_64/bin/../libexec/gcc/x86_64-w64-mingw32/15.1.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\cchO3jbQ.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\kelly\\AppData\\Local\\Temp\\ccEX8mlp.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
@@ -257,7 +263,7 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_e32bc.exe] ==> ignore
+          arg [cmTC_f9ac1.exe] ==> ignore
           arg [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o] ==> obj [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/crtbegin.o]
           arg [-LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0] ==> dir [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0]
@@ -268,10 +274,10 @@ events:
           arg [-LC:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../..] ==> dir [C:/Qt/Tools/mingw1510_64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../..]
           arg [-v] ==> ignore
           arg [--whole-archive] ==> ignore
-          arg [CMakeFiles\\cmTC_e32bc.dir/objects.a] ==> ignore
+          arg [CMakeFiles\\cmTC_f9ac1.dir/objects.a] ==> ignore
           arg [--no-whole-archive] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_e32bc.dll.a] ==> ignore
+          arg [libcmTC_f9ac1.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -320,7 +326,7 @@ events:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       Running the CXX compiler's linker: "../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https:/github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe" "-v"
       
@@ -330,7 +336,7 @@ events:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       Running the CXX compiler's linker: "../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https:/github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe" "-V"
       
@@ -340,7 +346,7 @@ events:
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
       - "C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "CMakeLists.txt:4 (project)"
+      - "CMakeLists.txt:3 (project)"
     message: |
       Running the CXX compiler's linker: "../src/gcc-15.1.0/configure --host=x86_64-w64-mingw32 --build=x86_64-w64-mingw32 --target=x86_64-w64-mingw32 --prefix=/mingw64 --with-sysroot=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64 --enable-host-shared --disable-multilib --enable-languages=c,c++,fortran,lto --enable-libstdcxx-time=yes --enable-threads=posix --enable-libgomp --enable-libatomic --enable-lto --enable-graphite --enable-checking=release --enable-mingw-wildcard --enable-fully-dynamic-string --enable-version-specific-runtime-libs --enable-libstdcxx-filesystem-ts=yes --disable-libssp --disable-libstdcxx-pch --disable-libstdcxx-debug --enable-bootstrap --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-gnu-as --with-gnu-ld --with-arch=nocona --with-tune=core2 --with-libiconv --with-system-zlib --with-gmp=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpfr=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-mpc=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-isl=/c/buildroot/prerequisites/x86_64-w64-mingw32-static --with-pkgversion='x86_64-posix-seh-rev0, Built by MinGW-Builds project' --with-bugurl=https:/github.com/niXman/mingw-builds LD_FOR_TARGET=/c/buildroot/x86_64-1510-posix-seh-msvcrt-rt_v12-rev0/mingw64/bin/ld.exe" "--version"
       
@@ -355,34 +361,39 @@ events:
       - "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake:36 (find_dependency)"
       - "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6Dependencies.cmake:38 (_qt_internal_find_third_party_dependencies)"
       - "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6Config.cmake:196 (include)"
-      - "CMakeLists.txt:9 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-akh3hq"
-      binary: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-akh3hq"
+      source: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-1y2yj0"
+      binary: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-1y2yj0"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_FLAGS_DEBUG: "-DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g"
       CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/kwin"
+      CMAKE_MODULE_PATH: "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/platforms;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/kwin"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "C:/Qt/6.12.0/mingw_64/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
     buildResult:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-akh3hq'
+        Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-1y2yj0'
         
-        Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_ea6b1/fast
-        C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_ea6b1.dir\\build.make CMakeFiles/cmTC_ea6b1.dir/build
-        mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-akh3hq'
-        Building CXX object CMakeFiles/cmTC_ea6b1.dir/src.cxx.obj
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles\\cmTC_ea6b1.dir\\src.cxx.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-akh3hq\\src.cxx
-        Linking CXX executable cmTC_ea6b1.exe
-        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_ea6b1.dir\\link.txt --verbose=1
-        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_ea6b1.dir/objects.a
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_ea6b1.dir/objects.a @CMakeFiles\\cmTC_ea6b1.dir\\objects1.rsp
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -Wl,--whole-archive CMakeFiles\\cmTC_ea6b1.dir/objects.a -Wl,--no-whole-archive -o cmTC_ea6b1.exe -Wl,--out-implib,libcmTC_ea6b1.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_ea6b1.dir\\linkLibs.rsp
-        mingw32-make[1]: Leaving directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-akh3hq'
+        Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_0494a/fast
+        C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_0494a.dir\\build.make CMakeFiles/cmTC_0494a.dir/build
+        mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-1y2yj0'
+        Building CXX object CMakeFiles/cmTC_0494a.dir/src.cxx.obj
+        c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++17 -o CMakeFiles\\cmTC_0494a.dir\\src.cxx.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-1y2yj0\\src.cxx
+        Linking CXX executable cmTC_0494a.exe
+        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_0494a.dir\\link.txt --verbose=1
+        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_0494a.dir/objects.a
+        C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_0494a.dir/objects.a @CMakeFiles\\cmTC_0494a.dir\\objects1.rsp
+        c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -Wl,--whole-archive CMakeFiles\\cmTC_0494a.dir/objects.a -Wl,--no-whole-archive -o cmTC_0494a.exe -Wl,--out-implib,libcmTC_0494a.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_0494a.dir\\linkLibs.rsp
+        mingw32-make[1]: Leaving directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-1y2yj0'
         
       exitCode: 0
   -
@@ -400,34 +411,39 @@ events:
       - "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake:51 (_qt_internal_find_qt_dependencies)"
       - "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake:40 (include)"
       - "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/Qt6Config.cmake:257 (find_package)"
-      - "CMakeLists.txt:9 (find_package)"
+      - "CMakeLists.txt:10 (find_package)"
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-wmh3fx"
-      binary: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-wmh3fx"
+      source: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-coww8m"
+      binary: "C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-coww8m"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_FLAGS_DEBUG: "-DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g"
       CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/kwin"
+      CMAKE_MODULE_PATH: "C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/platforms;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/extra-cmake-modules/find-modules;C:/Qt/6.12.0/mingw_64/lib/cmake/Qt6/3rdparty/kwin"
+      QT_ADDITIONAL_PACKAGES_PREFIX_PATH: ""
+      QT_CHAINLOAD_TOOLCHAIN_FILE: ""
+      QT_TOOLCHAIN_INCLUDE_FILE: ""
+      QT_TOOLCHAIN_RELOCATABLE_CMAKE_DIR: "C:/Qt/6.12.0/mingw_64/lib/cmake"
+      QT_TOOLCHAIN_RELOCATABLE_PREFIX: ""
     buildResult:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-wmh3fx'
+        Change Dir: 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-coww8m'
         
-        Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_c7b98/fast
-        C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_c7b98.dir\\build.make CMakeFiles/cmTC_c7b98.dir/build
-        mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-wmh3fx'
-        Building CXX object CMakeFiles/cmTC_c7b98.dir/src.cxx.obj
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles\\cmTC_c7b98.dir\\src.cxx.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-wmh3fx\\src.cxx
-        Linking CXX executable cmTC_c7b98.exe
-        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_c7b98.dir\\link.txt --verbose=1
-        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_c7b98.dir/objects.a
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_c7b98.dir/objects.a @CMakeFiles\\cmTC_c7b98.dir\\objects1.rsp
-        C:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -Wl,--whole-archive CMakeFiles\\cmTC_c7b98.dir/objects.a -Wl,--no-whole-archive -o cmTC_c7b98.exe -Wl,--out-implib,libcmTC_c7b98.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_c7b98.dir\\linkLibs.rsp
-        mingw32-make[1]: Leaving directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-wmh3fx'
+        Run Build Command(s): C:/Qt/Tools/CMake_64/bin/cmake.exe -E env VERBOSE=1 C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe -f Makefile cmTC_7d220/fast
+        C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_7d220.dir\\build.make CMakeFiles/cmTC_7d220.dir/build
+        mingw32-make[1]: Entering directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-coww8m'
+        Building CXX object CMakeFiles/cmTC_7d220.dir/src.cxx.obj
+        c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DHAVE_STDATOMIC  -std=gnu++17 -o CMakeFiles\\cmTC_7d220.dir\\src.cxx.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\build\\CMakeFiles\\CMakeScratch\\TryCompile-coww8m\\src.cxx
+        Linking CXX executable cmTC_7d220.exe
+        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_7d220.dir\\link.txt --verbose=1
+        C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_7d220.dir/objects.a
+        C:\\Qt\\Tools\\mingw1510_64\\bin\\ar.exe qc CMakeFiles\\cmTC_7d220.dir/objects.a @CMakeFiles\\cmTC_7d220.dir\\objects1.rsp
+        c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -Wl,--whole-archive CMakeFiles\\cmTC_7d220.dir/objects.a -Wl,--no-whole-archive -o cmTC_7d220.exe -Wl,--out-implib,libcmTC_7d220.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_7d220.dir\\linkLibs.rsp
+        mingw32-make[1]: Leaving directory 'C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/CMakeScratch/TryCompile-coww8m'
         
       exitCode: 0
 ...

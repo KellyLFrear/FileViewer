@@ -68,29 +68,70 @@ include CMakeFiles/FileViewer.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/FileViewer.dir/flags.make
 
+FileViewer_autogen/timestamp: C:/Qt/6.12.0/mingw_64/bin/moc.exe
+FileViewer_autogen/timestamp: C:/Qt/6.12.0/mingw_64/bin/uic.exe
+FileViewer_autogen/timestamp: CMakeFiles/FileViewer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target FileViewer"
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/FileViewer_autogen.dir/AutogenInfo.json Debug
+	C:\Qt\Tools\CMake_64\bin\cmake.exe -E touch C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/timestamp
+
+CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj: CMakeFiles/FileViewer.dir/flags.make
+CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj: CMakeFiles/FileViewer.dir/includes_CXX.rsp
+CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj: FileViewer_autogen/mocs_compilation.cpp
+CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj: CMakeFiles/FileViewer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\FileViewer.dir\FileViewer_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\FileViewer.dir\FileViewer_autogen\mocs_compilation.cpp.obj -c C:\Users\kelly\Desktop\CS542\FileViewer\build\FileViewer_autogen\mocs_compilation.cpp
+
+CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.i"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\kelly\Desktop\CS542\FileViewer\build\FileViewer_autogen\mocs_compilation.cpp > CMakeFiles\FileViewer.dir\FileViewer_autogen\mocs_compilation.cpp.i
+
+CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.s"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\kelly\Desktop\CS542\FileViewer\build\FileViewer_autogen\mocs_compilation.cpp -o CMakeFiles\FileViewer.dir\FileViewer_autogen\mocs_compilation.cpp.s
+
 CMakeFiles/FileViewer.dir/main.cpp.obj: CMakeFiles/FileViewer.dir/flags.make
 CMakeFiles/FileViewer.dir/main.cpp.obj: CMakeFiles/FileViewer.dir/includes_CXX.rsp
 CMakeFiles/FileViewer.dir/main.cpp.obj: C:/Users/kelly/Desktop/CS542/FileViewer/main.cpp
 CMakeFiles/FileViewer.dir/main.cpp.obj: CMakeFiles/FileViewer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/FileViewer.dir/main.cpp.obj"
-	C:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FileViewer.dir/main.cpp.obj -MF CMakeFiles\FileViewer.dir\main.cpp.obj.d -o CMakeFiles\FileViewer.dir\main.cpp.obj -c C:\Users\kelly\Desktop\CS542\FileViewer\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/FileViewer.dir/main.cpp.obj"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FileViewer.dir/main.cpp.obj -MF CMakeFiles\FileViewer.dir\main.cpp.obj.d -o CMakeFiles\FileViewer.dir\main.cpp.obj -c C:\Users\kelly\Desktop\CS542\FileViewer\main.cpp
 
 CMakeFiles/FileViewer.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FileViewer.dir/main.cpp.i"
-	C:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\kelly\Desktop\CS542\FileViewer\main.cpp > CMakeFiles\FileViewer.dir\main.cpp.i
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\kelly\Desktop\CS542\FileViewer\main.cpp > CMakeFiles\FileViewer.dir\main.cpp.i
 
 CMakeFiles/FileViewer.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FileViewer.dir/main.cpp.s"
-	C:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\kelly\Desktop\CS542\FileViewer\main.cpp -o CMakeFiles\FileViewer.dir\main.cpp.s
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\kelly\Desktop\CS542\FileViewer\main.cpp -o CMakeFiles\FileViewer.dir\main.cpp.s
+
+CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: CMakeFiles/FileViewer.dir/flags.make
+CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: CMakeFiles/FileViewer.dir/includes_CXX.rsp
+CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: C:/Users/kelly/Desktop/CS542/FileViewer/frontend/MainWindow.cpp
+CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: CMakeFiles/FileViewer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj -MF CMakeFiles\FileViewer.dir\frontend\MainWindow.cpp.obj.d -o CMakeFiles\FileViewer.dir\frontend\MainWindow.cpp.obj -c C:\Users\kelly\Desktop\CS542\FileViewer\frontend\MainWindow.cpp
+
+CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.i"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\kelly\Desktop\CS542\FileViewer\frontend\MainWindow.cpp > CMakeFiles\FileViewer.dir\frontend\MainWindow.cpp.i
+
+CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.s"
+	c:\Qt\Tools\mingw1510_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\kelly\Desktop\CS542\FileViewer\frontend\MainWindow.cpp -o CMakeFiles\FileViewer.dir\frontend\MainWindow.cpp.s
 
 # Object files for target FileViewer
 FileViewer_OBJECTS = \
-"CMakeFiles/FileViewer.dir/main.cpp.obj"
+"CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj" \
+"CMakeFiles/FileViewer.dir/main.cpp.obj" \
+"CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj"
 
 # External object files for target FileViewer
 FileViewer_EXTERNAL_OBJECTS =
 
+FileViewer.exe: CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj
 FileViewer.exe: CMakeFiles/FileViewer.dir/main.cpp.obj
+FileViewer.exe: CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj
 FileViewer.exe: CMakeFiles/FileViewer.dir/build.make
 FileViewer.exe: C:/Qt/6.12.0/mingw_64/lib/libQt6Widgets.a
 FileViewer.exe: C:/Qt/6.12.0/mingw_64/lib/libQt6Gui.a
@@ -98,7 +139,7 @@ FileViewer.exe: C:/Qt/6.12.0/mingw_64/lib/libQt6Core.a
 FileViewer.exe: CMakeFiles/FileViewer.dir/linkLibs.rsp
 FileViewer.exe: CMakeFiles/FileViewer.dir/objects1.rsp
 FileViewer.exe: CMakeFiles/FileViewer.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable FileViewer.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable FileViewer.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\FileViewer.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -109,7 +150,7 @@ CMakeFiles/FileViewer.dir/clean:
 	$(CMAKE_COMMAND) -P CMakeFiles\FileViewer.dir\cmake_clean.cmake
 .PHONY : CMakeFiles/FileViewer.dir/clean
 
-CMakeFiles/FileViewer.dir/depend:
+CMakeFiles/FileViewer.dir/depend: FileViewer_autogen/timestamp
 	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\kelly\Desktop\CS542\FileViewer C:\Users\kelly\Desktop\CS542\FileViewer C:\Users\kelly\Desktop\CS542\FileViewer\build C:\Users\kelly\Desktop\CS542\FileViewer\build C:\Users\kelly\Desktop\CS542\FileViewer\build\CMakeFiles\FileViewer.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/FileViewer.dir/depend
 
