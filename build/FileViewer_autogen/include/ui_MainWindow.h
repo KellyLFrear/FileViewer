@@ -85,6 +85,7 @@ public:
         actionResumeTail->setObjectName("actionResumeTail");
         actionAutoScroll = new QAction(MainWindow);
         actionAutoScroll->setObjectName("actionAutoScroll");
+        actionAutoScroll->setCheckable(true);
         actionRegexRules = new QAction(MainWindow);
         actionRegexRules->setObjectName("actionRegexRules");
         actionCaptureText = new QAction(MainWindow);

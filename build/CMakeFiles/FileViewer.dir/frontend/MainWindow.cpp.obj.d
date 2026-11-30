@@ -390,6 +390,13 @@ CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qcursor.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qbitmap.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QTimer \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qtimer.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qbasictimer.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qeventloop.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/qdeadlinetimer.h \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QString \
  C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/include/ui_MainWindow.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/QVariant \
  C:/Qt/6.12.0/mingw_64/include/QtGui/QAction \
@@ -397,10 +404,6 @@ CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qapplication.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreevent.h \
- C:/Qt/6.12.0/mingw_64/include/QtCore/qbasictimer.h \
- C:/Qt/6.12.0/mingw_64/include/QtCore/qabstracteventdispatcher.h \
- C:/Qt/6.12.0/mingw_64/include/QtCore/qeventloop.h \
- C:/Qt/6.12.0/mingw_64/include/QtCore/qdeadlinetimer.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qnativeinterface.h \
  C:/Qt/6.12.0/mingw_64/include/QtCore/qcoreapplication_platform.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qguiapplication.h \
@@ -531,4 +534,9 @@ CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtCore/QTextStream \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/QMessageBox \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qmessagebox.h \
- C:/Qt/6.12.0/mingw_64/include/QtWidgets/qdialogbuttonbox.h
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/QTextCursor \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/QScrollBar \
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qscrollbar.h \
+ C:/Qt/6.12.0/mingw_64/include/QtGui/QIcon \
+ C:/Qt/6.12.0/mingw_64/include/QtCore/QSize

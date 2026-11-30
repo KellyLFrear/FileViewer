@@ -1,5 +1,7 @@
 C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/W4B5VDZ4WS/moc_MainWindow.cpp: C:/Users/kelly/Desktop/CS542/FileViewer/frontend/MainWindow.h \
   C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/moc_predefs.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QString \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/QTimer \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q17memory.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q20bit.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q20functional.h \
@@ -9,6 +11,7 @@ C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/W4B5VDZ4WS/moc_
   C:/Qt/6.12.0/mingw_64/include/QtCore/q20utility.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q23type_traits.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/q23utility.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qabstracteventdispatcher.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qalgorithms.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qalloc.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qanystringview.h \
@@ -19,6 +22,7 @@ C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/W4B5VDZ4WS/moc_
   C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qatomic_cxx11.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbasicatomic.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qbasictimer.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbindingstorage.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbitarray.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qbytearray.h \
@@ -39,8 +43,10 @@ C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/W4B5VDZ4WS/moc_
   C:/Qt/6.12.0/mingw_64/include/QtCore/qcontiguouscache.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qdarwinhelpers.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qdatastream.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qdeadlinetimer.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qdebug.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qendian.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qeventloop.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qexceptionhandling.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qflags.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qfloat16.h \
@@ -113,6 +119,7 @@ C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/W4B5VDZ4WS/moc_
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtenvironmentvariables.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtextstream.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtformat_impl.h \
+  C:/Qt/6.12.0/mingw_64/include/QtCore/qtimer.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtmetamacros.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtnoop.h \
   C:/Qt/6.12.0/mingw_64/include/QtCore/qtpreprocessorsupport.h \
