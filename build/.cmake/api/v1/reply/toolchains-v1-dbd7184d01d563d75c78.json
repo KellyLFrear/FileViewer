@@ -46,7 +46,7 @@
 						"kernel32"
 					]
 				},
-				"path" : "C:/Qt/Tools/mingw1510_64/bin/g++.exe",
+				"path" : "c:/Qt/Tools/mingw1510_64/bin/g++.exe",
 				"version" : "15.1.0"
 			},
 			"language" : "CXX",
@@ -73,7 +73,7 @@
 			"compiler" : 
 			{
 				"implicit" : {},
-				"path" : "C:/msys64/ucrt64/bin/windres.exe"
+				"path" : "C:/Qt/Tools/mingw1510_64/bin/windres.exe"
 			},
 			"language" : "RC",
 			"sourceFileExtensions" : 

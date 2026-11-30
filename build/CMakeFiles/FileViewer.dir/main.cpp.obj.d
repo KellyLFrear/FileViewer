@@ -417,4 +417,5 @@ CMakeFiles/FileViewer.dir/main.cpp.obj: \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qfontinfo.h \
  C:/Qt/6.12.0/mingw_64/include/QtGui/qfontvariableaxis.h \
  C:/Qt/6.12.0/mingw_64/include/QtWidgets/qsizepolicy.h \
- C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h
+ C:/Qt/6.12.0/mingw_64/include/QtWidgets/qtabwidget.h \
+ C:\Users\kelly\Desktop\CS542\FileViewer\frontend/MainWindow.h

@@ -2,17 +2,18 @@
 #include <QApplication>
 #include <QMainWindow>
 
+#include "frontend/MainWindow.h"
+
 using namespace std;
 
 // Note: to open, we enter .\build\FileViewer.exe into Terminal!!
+// Somethimes I need to run this prior: $env:Path = "C:\Qt\6.12.0\mingw_64\bin;C:\Qt\Tools\mingw1510_64\bin;" + $env:Path
 
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
-    QMainWindow window;
-    window.setWindowTitle("FileViewer");
-    window.resize(800, 600);
+    MainWindow window;
     window.show();
 
     return app.exec();
