@@ -1,5 +1,5 @@
-C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/FileViewer.dir
-C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/edit_cache.dir
-C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/rebuild_cache.dir
-C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/FileViewer_autogen_timestamp_deps.dir
-C:/Users/kelly/Desktop/CS542/FileViewer/build/CMakeFiles/FileViewer_autogen.dir
+C:/Users/neura/Documents/GitHub/FileViewer/build/CMakeFiles/FileViewer.dir
+C:/Users/neura/Documents/GitHub/FileViewer/build/CMakeFiles/edit_cache.dir
+C:/Users/neura/Documents/GitHub/FileViewer/build/CMakeFiles/rebuild_cache.dir
+C:/Users/neura/Documents/GitHub/FileViewer/build/CMakeFiles/FileViewer_autogen_timestamp_deps.dir
+C:/Users/neura/Documents/GitHub/FileViewer/build/CMakeFiles/FileViewer_autogen.dir

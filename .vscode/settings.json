@@ -1,11 +1,24 @@
 {
-    "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
-    "cmake.generator": "MinGW Makefiles",
+    "cmake.cmakePath": "C:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe",
+    "cmake.generator": "Ninja",
+
+    // Where CMake should look for Qt
     "cmake.configureSettings": {
-        "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1510_64/bin/g++.exe",
-        "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/mingw1510_64/bin/mingw32-make.exe",
-        "CMAKE_PREFIX_PATH": "C:/Qt/6.12.0/mingw_64"
+        "CMAKE_PREFIX_PATH": "C:\\Qt\\6.12.0\\mingw_64",
+        "CMAKE_MAKE_PROGRAM": "C:\\Qt\\Tools\\Ninja\\ninja.exe"
     },
-    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
-    "cmake.sourceDirectory": "${workspaceFolder}"
+
+    // Windows only: where Qt's MinGW compiler lives, so "Select a Kit" can find it
+    "cmake.additionalCompilerSearchDirs": ["C:\\Qt\\Tools\\mingw1310_64\\bin"],
+
+    // Windows only: put Qt's DLLs on PATH when VS Code runs or debugs the app
+    "cmake.debugConfig": {
+        "environment": [
+            { "name": "PATH", "value": 
+            "C:\\Qt\\6.12.0\\mingw_64\\bin;C:\\Qt\\Tools\\mingw1310_64\\bin;${env:PATH}" }
+        ]
+    },
+
+    // Let the C/C++ extension get include paths from CMake
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools"
 }

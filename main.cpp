@@ -16,7 +16,7 @@ int main(int argc, char *argv[])
     QApplication app(argc, argv);
 
     // Loads Stylesheet
-    QFile styleFile("frontend/styles/mainwindow.qss");
+    QFile styleFile(":/frontend/styles/mainwindow.qss");
 
     if (styleFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
         app.setStyleSheet(QString::fromUtf8(styleFile.readAll()));

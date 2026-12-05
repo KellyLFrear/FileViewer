@@ -1,5 +1,6 @@
 #include "MainWindow.h"
 #include "ui_MainWindow.h"
+
 #include <QHeaderView>
 #include <QFileDialog>
 #include <QFile>
@@ -9,6 +10,12 @@
 #include <QScrollBar>
 #include <QIcon>
 #include <QSize>
+#include <QDir>
+#include <QFileInfo>
+#include <QFileInfoList>
+#include <QClipBoard>
+#include <QRegularExpression>
+#include <QRegularExpressionMatch>
 
 // Constructor
 MainWindow::MainWindow(QWidget *parent)
@@ -20,31 +27,31 @@ MainWindow::MainWindow(QWidget *parent)
 
     // Setup Icons (All From Lucide.dev :D)
     ui->actionOpenFile->setIcon(
-        QIcon("frontend/icons/folder-open.svg"));
+        QIcon(":/frontend/icons/folder-open.svg"));
 
     ui->actionAutoLoad->setIcon(
-        QIcon("frontend/icons/folder-sync.svg"));
+        QIcon(":/frontend/icons/folder-sync.svg"));
 
     ui->actionStopAutoLoad->setIcon(
-        QIcon("frontend/icons/folder-stop.svg"));
+        QIcon(":/frontend/icons/folder-stop.svg"));
 
     ui->actionExit2->setIcon(
-        QIcon("frontend/icons/exit.svg"));
+        QIcon(":/frontend/icons/exit.svg"));
 
     ui->actionCaptureText->setIcon(
-        QIcon("frontend/icons/clipboard.svg"));
+        QIcon(":/frontend/icons/clipboard.svg"));
 
     ui->actionPauseTail->setIcon(
-        QIcon("frontend/icons/circle-pause.svg"));
+        QIcon(":/frontend/icons/circle-pause.svg"));
 
     ui->actionResumeTail->setIcon(
-        QIcon("frontend/icons/circle-play.svg"));
+        QIcon(":/frontend/icons/circle-play.svg"));
 
     ui->actionCaptureText->setIcon(
-        QIcon("frontend/icons/clipboard.svg"));
+        QIcon(":/frontend/icons/clipboard.svg"));
 
     ui->actionRegexRules->setIcon(
-        QIcon("frontend/icons/regex.svg"));
+        QIcon(":/frontend/icons/regex.svg"));
 
     // Configure Toolbar Icon Appearance
     ui->mainToolBar->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
@@ -74,7 +81,19 @@ MainWindow::MainWindow(QWidget *parent)
 
     // Connect Open File Action
     connect(ui->actionOpenFile, &QAction::triggered,
-        this, &MainWindow::openFile);
+        this, &MainWindow::setTargetFile);
+    
+    // Connect Auto Load Action
+    connect(ui->actionAutoLoad, &QAction::triggered,
+        this, &MainWindow::setTargetDirectory);
+
+    // Connect Capture Text Action
+    connect(ui->actionCaptureText, &QAction::triggered,
+        this, &MainWindow::captureText);
+    
+    // Connect Add Rule Button for Regex
+    connect(ui->addRuleButton, &QPushButton::clicked,
+        this, &MainWindow::applyRegex);
 
     // Initialize File Tailing Timer
     tailTimer = new QTimer(this);
@@ -91,13 +110,147 @@ MainWindow::MainWindow(QWidget *parent)
     // Connect Resume Tail Action
     connect(ui->actionResumeTail, &QAction::triggered,
             this, &MainWindow::resumeTail);
+    
+    // Initialize directory polling timer
+    dirTimer = new QTimer(this);
+    dirTimer->setInterval(1000);
 
+    // Connect timer to Auto Load
+    connect(dirTimer, &QTimer::timeout, this, &MainWindow::autoLoad);
+
+    // Initialize tailing timer
+    tailingTimer = new QTimer(this);
+    tailingTimer->setInterval(100);
+
+    connect(tailingTimer, &QTimer::timeout, this, &MainWindow::tail);
 }
 
 // Destructor
 MainWindow::~MainWindow()
 {
     delete ui;
+}
+
+void MainWindow::applyRegex()
+{
+    QString regex = ui->regexPatternInput->text();
+
+    highlighter = new Highlighter(ui->logDisplay->document(), regex);
+}
+
+void MainWindow::captureText()
+{
+    ui->logDisplay->copy();
+    QString selectedText = QApplication::clipboard()->text();
+
+    if (!analysisWindow) {
+        analysisWindow = new QPlainTextEdit(this);
+        analysisWindow->setWindowFlag(Qt::Window);
+        analysisWindow->setAttribute(Qt::WA_DeleteOnClose);
+        analysisWindow->setWindowTitle("Text Capture");
+        analysisWindow->resize(500, 400);
+    }
+
+    analysisWindow->appendPlainText(selectedText);
+    analysisWindow->show();
+    analysisWindow->raise();
+    analysisWindow->activateWindow();
+}
+
+void MainWindow::setTargetFile()
+{
+    if (tailingTimer->isActive())
+        tailingTimer->stop();
+    
+    targetFile = QFileDialog::getOpenFileName(this, "Open File", "", "Text Files (*.txt);;Log Files (*.log);;All Files (*)");
+
+    m_pos = 0;
+    m_buffer.clear();
+    ui->logDisplay->clear();
+    ui->filePathLabel->setText("Current File: " + targetFile);
+
+    tailingTimer->start();
+}
+
+void MainWindow::tail()
+{
+    if (targetFile.isEmpty())
+        return;
+    
+    QFile file(targetFile);
+
+    if (!file.open(QIODevice::ReadOnly))
+        return;
+
+    const qint64 size = file.size();
+    if (size < m_pos) {
+        m_pos = 0;
+        m_buffer.clear();
+    }
+
+    if (size == m_pos)
+        return;
+    
+    file.seek(m_pos);
+    m_buffer += file.read(size - m_pos);
+    m_pos = file.pos();
+
+    int nl;
+    while ((nl = m_buffer.indexOf('\n')) != -1) {
+        ui->logDisplay->appendPlainText(
+            QString::fromUtf8(m_buffer.left(nl)).trimmed()
+        );
+        m_buffer.remove(0, nl + 1);
+    }
+}
+
+void MainWindow::setTargetDirectory()
+{
+    // we are setting a new directory, so we need to
+    // stop any active autoLoad timer before preceding
+    if (dirTimer->isActive())
+        dirTimer->stop();
+
+    targetDirectory = QFileDialog::getExistingDirectory(this, "Open Directory", "", QFileDialog::ShowDirsOnly | QFileDialog::DontResolveSymlinks);
+    dirTimer->start();
+}
+
+void MainWindow::autoLoad()
+{
+    QDir directory(targetDirectory);
+
+    // if the directory does not exist, then exit the function
+    if (!directory.exists())
+        return;
+    
+    // looking for files and sorting them by modification time
+    QFileInfoList fileList = directory.entryInfoList(QDir::Files, QDir::Time);
+
+    if (fileList.isEmpty())
+        return;
+    
+    // if the file list is not empty, then the first
+    // item will be the most recently modified file
+    QString filePath = fileList.first().absoluteFilePath();
+
+    QFile newestFile(filePath);
+
+    if (!newestFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        QMessageBox::warning(
+            this,
+            "Error",
+            "Unable to open the selected file"
+        );
+        return;
+    }
+
+    QTextStream in(&newestFile);
+    QString data = in.readAll();
+
+    ui->logDisplay->setPlainText(data);
+    ui->filePathLabel->setText("Current File: " + filePath);
+
+    newestFile.close();
 }
 
 // Function That'll Allow The User To Open A File

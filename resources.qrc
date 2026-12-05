@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file>frontend/styles/mainwindow.qss</file>
+        <file>frontend/icons/chevron-down.svg</file>
+        <file>frontend/icons/circle-play.svg</file>
+        <file>frontend/icons/exit.svg</file>
+        <file>frontend/icons/clipboard.svg</file>
+        <file>frontend/icons/circle-pause.svg</file>
+        <file>frontend/icons/folder-stop.svg</file>
+        <file>frontend/icons/folder-open.svg</file>
+        <file>frontend/icons/folder-sync.svg</file>
+        <file>frontend/icons/regex.svg</file>
+    </qresource>
+</RCC>
