@@ -140,32 +140,22 @@
       </widget>
      </item>
      <item>
-      <widget class="QLabel" name="regexActionLabel">
-       <property name="text">
-        <string>Action:</string>
-       </property>
-      </widget>
-     </item>
-     <item>
-      <widget class="QComboBox" name="regexActionComboBox">
+      <layout class="QHBoxLayout" name="horizontalLayout_4">
        <item>
-        <property name="text">
-         <string>Highlight ON</string>
-        </property>
+        <widget class="QPushButton" name="addRuleButton">
+         <property name="text">
+          <string>Add Rule</string>
+         </property>
+        </widget>
        </item>
        <item>
-        <property name="text">
-         <string>Highlight OFF</string>
-        </property>
+        <widget class="QPushButton" name="removeRuleButton">
+         <property name="text">
+          <string>Remove Rule</string>
+         </property>
+        </widget>
        </item>
-      </widget>
-     </item>
-     <item>
-      <widget class="QPushButton" name="addRuleButton">
-       <property name="text">
-        <string>Add Rule</string>
-       </property>
-      </widget>
+      </layout>
      </item>
      <item>
       <widget class="QLabel" name="activeRulesLabel">
@@ -200,24 +190,6 @@
         </property>
        </column>
       </widget>
-     </item>
-     <item>
-      <layout class="QHBoxLayout" name="horizontalLayout_2">
-       <item>
-        <widget class="QPushButton" name="editRuleButton">
-         <property name="text">
-          <string>Edit Rule</string>
-         </property>
-        </widget>
-       </item>
-       <item>
-        <widget class="QPushButton" name="removeRuleButton">
-         <property name="text">
-          <string>Remove Rule</string>
-         </property>
-        </widget>
-       </item>
-      </layout>
      </item>
     </layout>
    </widget>
