@@ -1,20 +1,32 @@
 [
 {
-  "directory": "C:/Users/kelly/Desktop/CS542/FileViewer/build",
-  "command": "c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/FileViewer.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\FileViewer_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\build\\FileViewer_autogen\\mocs_compilation.cpp",
-  "file": "C:/Users/kelly/Desktop/CS542/FileViewer/build/FileViewer_autogen/mocs_compilation.cpp",
-  "output": "CMakeFiles/FileViewer.dir/FileViewer_autogen/mocs_compilation.cpp.obj"
+  "directory": "C:/Users/neura/Documents/GitHub/FileViewer/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/neura/Documents/GitHub/FileViewer/build/FileViewer_autogen/include -isystem C:/Qt/6.12.0/mingw_64/include/QtWidgets -isystem C:/Qt/6.12.0/mingw_64/include -isystem C:/Qt/6.12.0/mingw_64/include/QtCore -isystem C:/Qt/6.12.0/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.12.0/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\FileViewer_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\build\\FileViewer_autogen\\mocs_compilation.cpp",
+  "file": "C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\build\\FileViewer_autogen\\mocs_compilation.cpp",
+  "output": "CMakeFiles\\FileViewer.dir\\FileViewer_autogen\\mocs_compilation.cpp.obj"
 },
 {
-  "directory": "C:/Users/kelly/Desktop/CS542/FileViewer/build",
-  "command": "c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/FileViewer.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\main.cpp.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\main.cpp",
-  "file": "C:/Users/kelly/Desktop/CS542/FileViewer/main.cpp",
-  "output": "CMakeFiles/FileViewer.dir/main.cpp.obj"
+  "directory": "C:/Users/neura/Documents/GitHub/FileViewer/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/neura/Documents/GitHub/FileViewer/build/FileViewer_autogen/include -isystem C:/Qt/6.12.0/mingw_64/include/QtWidgets -isystem C:/Qt/6.12.0/mingw_64/include -isystem C:/Qt/6.12.0/mingw_64/include/QtCore -isystem C:/Qt/6.12.0/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.12.0/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\main.cpp.obj -c C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\main.cpp",
+  "file": "C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\main.cpp",
+  "output": "CMakeFiles\\FileViewer.dir\\main.cpp.obj"
 },
 {
-  "directory": "C:/Users/kelly/Desktop/CS542/FileViewer/build",
-  "command": "c:\\Qt\\Tools\\mingw1510_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/FileViewer.dir/includes_CXX.rsp -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\frontend\\MainWindow.cpp.obj -c C:\\Users\\kelly\\Desktop\\CS542\\FileViewer\\frontend\\MainWindow.cpp",
-  "file": "C:/Users/kelly/Desktop/CS542/FileViewer/frontend/MainWindow.cpp",
-  "output": "CMakeFiles/FileViewer.dir/frontend/MainWindow.cpp.obj"
+  "directory": "C:/Users/neura/Documents/GitHub/FileViewer/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/neura/Documents/GitHub/FileViewer/build/FileViewer_autogen/include -isystem C:/Qt/6.12.0/mingw_64/include/QtWidgets -isystem C:/Qt/6.12.0/mingw_64/include -isystem C:/Qt/6.12.0/mingw_64/include/QtCore -isystem C:/Qt/6.12.0/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.12.0/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\frontend\\MainWindow.cpp.obj -c C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\frontend\\MainWindow.cpp",
+  "file": "C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\frontend\\MainWindow.cpp",
+  "output": "CMakeFiles\\FileViewer.dir\\frontend\\MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/neura/Documents/GitHub/FileViewer/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/neura/Documents/GitHub/FileViewer/build/FileViewer_autogen/include -isystem C:/Qt/6.12.0/mingw_64/include/QtWidgets -isystem C:/Qt/6.12.0/mingw_64/include -isystem C:/Qt/6.12.0/mingw_64/include/QtCore -isystem C:/Qt/6.12.0/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.12.0/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\frontend\\Highlighter.cpp.obj -c C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\frontend\\Highlighter.cpp",
+  "file": "C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\frontend\\Highlighter.cpp",
+  "output": "CMakeFiles\\FileViewer.dir\\frontend\\Highlighter.cpp.obj"
+},
+{
+  "directory": "C:/Users/neura/Documents/GitHub/FileViewer/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/neura/Documents/GitHub/FileViewer/build/FileViewer_autogen/include -isystem C:/Qt/6.12.0/mingw_64/include/QtWidgets -isystem C:/Qt/6.12.0/mingw_64/include -isystem C:/Qt/6.12.0/mingw_64/include/QtCore -isystem C:/Qt/6.12.0/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.12.0/mingw_64/include/QtGui -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17 -o CMakeFiles\\FileViewer.dir\\FileViewer_autogen\\EWIEGA46WW\\qrc_resources.cpp.obj -c C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\build\\FileViewer_autogen\\EWIEGA46WW\\qrc_resources.cpp",
+  "file": "C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\build\\FileViewer_autogen\\EWIEGA46WW\\qrc_resources.cpp",
+  "output": "CMakeFiles\\FileViewer.dir\\FileViewer_autogen\\EWIEGA46WW\\qrc_resources.cpp.obj"
 }
 ]

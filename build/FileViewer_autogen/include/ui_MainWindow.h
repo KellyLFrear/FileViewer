@@ -133,7 +133,7 @@ public:
         MainWindow->addToolBar(Qt::ToolBarArea::TopToolBarArea, mainToolBar);
         regexDockWidget = new QDockWidget(MainWindow);
         regexDockWidget->setObjectName("regexDockWidget");
-        regexDockWidget->setMinimumSize(QSize(250, 334));
+        regexDockWidget->setMinimumSize(QSize(250, 376));
         dockWidgetContents = new QWidget();
         dockWidgetContents->setObjectName("dockWidgetContents");
         verticalLayout_2 = new QVBoxLayout(dockWidgetContents);
@@ -172,12 +172,10 @@ public:
         verticalLayout_2->addWidget(activeRulesLabel);
 
         regexRulesTable = new QTableWidget(dockWidgetContents);
-        if (regexRulesTable->columnCount() < 2)
-            regexRulesTable->setColumnCount(2);
+        if (regexRulesTable->columnCount() < 1)
+            regexRulesTable->setColumnCount(1);
         QTableWidgetItem *__qtablewidgetitem = new QTableWidgetItem();
         regexRulesTable->setHorizontalHeaderItem(0, __qtablewidgetitem);
-        QTableWidgetItem *__qtablewidgetitem1 = new QTableWidgetItem();
-        regexRulesTable->setHorizontalHeaderItem(1, __qtablewidgetitem1);
         regexRulesTable->setObjectName("regexRulesTable");
         regexRulesTable->setEditTriggers(QAbstractItemView::EditTrigger::NoEditTriggers);
         regexRulesTable->setAlternatingRowColors(true);
@@ -254,15 +252,13 @@ public:
         regexPatternInput->setText(QString());
         regexPatternInput->setPlaceholderText(QCoreApplication::translate("MainWindow", "Enter Regular Expression", nullptr));
         regexActionLabel->setText(QCoreApplication::translate("MainWindow", "Action:", nullptr));
-        regexActionComboBox->setItemText(0, QCoreApplication::translate("MainWindow", "Highlight", nullptr));
-        regexActionComboBox->setItemText(1, QCoreApplication::translate("MainWindow", "Filter", nullptr));
+        regexActionComboBox->setItemText(0, QCoreApplication::translate("MainWindow", "Highlight ON", nullptr));
+        regexActionComboBox->setItemText(1, QCoreApplication::translate("MainWindow", "Highlight OFF", nullptr));
 
         addRuleButton->setText(QCoreApplication::translate("MainWindow", "Add Rule", nullptr));
         activeRulesLabel->setText(QCoreApplication::translate("MainWindow", "Active Rules:", nullptr));
         QTableWidgetItem *___qtablewidgetitem = regexRulesTable->horizontalHeaderItem(0);
         ___qtablewidgetitem->setText(QCoreApplication::translate("MainWindow", "Patterns", nullptr));
-        QTableWidgetItem *___qtablewidgetitem1 = regexRulesTable->horizontalHeaderItem(1);
-        ___qtablewidgetitem1->setText(QCoreApplication::translate("MainWindow", "Actions", nullptr));
         editRuleButton->setText(QCoreApplication::translate("MainWindow", "Edit Rule", nullptr));
         removeRuleButton->setText(QCoreApplication::translate("MainWindow", "Remove Rule", nullptr));
     } // retranslateUi
