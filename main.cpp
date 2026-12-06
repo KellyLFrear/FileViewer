@@ -30,7 +30,7 @@ int main(int argc, char *argv[])
     MainWindow& window = MainWindow::getInstance();
     window.show();
 
-    // Runs Application And Stores It's Exit Code
+    // Runs Application And Stores Its Exit Code
     int result = app.exec();
 
     // Destroys Singleton Instance Before QApplication

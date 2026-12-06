@@ -4,18 +4,29 @@
 #include <QSyntaxHighlighter>
 #include <QRegularExpression>
 #include <QTextCharFormat>
+#include <QVector>
 
 class Highlighter : public QSyntaxHighlighter
 {
     Q_OBJECT
 
     public:
-        Highlighter(QTextDocument* parent = nullptr, QString regex = QString());
-        void highlightBlock(const QString& text) override;
+        explicit Highlighter(QTextDocument* parent = nullptr);
+        bool addPattern(const QString& regex);
+        bool removePattern(int index);
+        void clearPatterns();
     
+    protected:
+        void highlightBlock(const QString& text) override;
+
     private:
-        QRegularExpression pattern;
-        QTextCharFormat format;
+        struct Rule {
+            QRegularExpression pattern;
+            QTextCharFormat format;
+        };
+
+        QVector<Rule> rules;
+        QTextCharFormat defaultFormat;
 };
 
 #endif

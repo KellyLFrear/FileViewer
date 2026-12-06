@@ -35,6 +35,7 @@ void MainWindow::destroyInstance(){
     instance = nullptr; // Sets Pointer To NULL
 }
 
+
 // Constructor
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent),
@@ -85,6 +86,9 @@ MainWindow::MainWindow(QWidget *parent)
         QHeaderView::Stretch
     );
 
+    // Initializing highlighter
+    highlighter = new Highlighter(ui->logDisplay->document());
+
     // Connect Exit Action
     connect(ui->actionExit2, &QAction::triggered,
         this, &QWidget::close);
@@ -111,15 +115,11 @@ MainWindow::MainWindow(QWidget *parent)
     
     // Connect Add Rule Button for Regex
     connect(ui->addRuleButton, &QPushButton::clicked,
-        this, &MainWindow::applyRegex);
+        this, &MainWindow::addRegex);
 
-    // Initialize File Tailing Timer
-    tailTimer = new QTimer(this);
-    tailTimer->setInterval(1000);
-
-    // Connect Timer To File Update Function
-    connect(tailTimer, &QTimer::timeout,
-            this, &MainWindow::updateFile);
+    // Connect Remove Rule Button for Regex
+    connect(ui->removeRuleButton, &QPushButton::clicked,
+        this, &MainWindow::removeRegex);
 
     // Connect Pause Tail Action
     connect(ui->actionPauseTail, &QAction::triggered,
@@ -131,7 +131,7 @@ MainWindow::MainWindow(QWidget *parent)
     
     // Initialize directory polling timer
     dirTimer = new QTimer(this);
-    dirTimer->setInterval(1000);
+    dirTimer->setInterval(100);
 
     // Connect timer to Auto Load
     connect(dirTimer, &QTimer::timeout, this, &MainWindow::autoLoad);
@@ -149,11 +149,32 @@ MainWindow::~MainWindow()
     delete ui;
 }
 
-void MainWindow::applyRegex()
+void MainWindow::addRegex()
 {
-    QString regex = ui->regexPatternInput->text();
+    QString regex = ui->regexPatternInput->text().trimmed();
 
-    highlighter = new Highlighter(ui->logDisplay->document(), regex);
+    if (regex.isEmpty())
+        return;
+
+    if (!highlighter->addPattern(regex)) {
+        return;
+    }
+
+    int row = ui->regexRulesTable->rowCount();
+    ui->regexRulesTable->insertRow(row);
+    ui->regexRulesTable->setItem(row, 0, new QTableWidgetItem(regex));
+    ui->regexRulesTable->scrollToBottom();
+    ui->regexPatternInput->clear();
+}
+
+void MainWindow::removeRegex()
+{
+    int row = ui->regexRulesTable->currentRow();
+
+    if (row >= 0) {
+        if (highlighter->removePattern(row))
+            ui->regexRulesTable->removeRow(row);
+    } 
 }
 
 void MainWindow::captureText()
@@ -175,18 +196,29 @@ void MainWindow::captureText()
     analysisWindow->activateWindow();
 }
 
-void MainWindow::setTargetFile()
+void MainWindow::switchToFile(const QString &path)
 {
-    if (tailingTimer->isActive())
-        tailingTimer->stop();
-    
-    targetFile = QFileDialog::getOpenFileName(this, "Open File", "", "Text Files (*.txt);;Log Files (*.log);;All Files (*)");
-
+    targetFile = path;
     m_pos = 0;
     m_buffer.clear();
     ui->logDisplay->clear();
     ui->filePathLabel->setText("Current File: " + targetFile);
+}
 
+void MainWindow::setTargetFile()
+{
+    const QString file = QFileDialog::getOpenFileName(
+        this, "Open File", "",
+        "Text Files (*.txt);;Log Files (*.log);;All Files (*)");
+
+    if (file.isEmpty())          // user cancelled: keep whatever was running
+        return;
+
+    // Single-file mode: turn off directory mode
+    dirTimer->stop();
+    tailingTimer->stop();
+
+    switchToFile(file);
     tailingTimer->start();
 }
 
@@ -224,165 +256,66 @@ void MainWindow::tail()
 
 void MainWindow::setTargetDirectory()
 {
-    // we are setting a new directory, so we need to
-    // stop any active autoLoad timer before preceding
-    if (dirTimer->isActive())
-        dirTimer->stop();
+    const QString dir = QFileDialog::getExistingDirectory(
+        this, "Open Directory", "",
+        QFileDialog::ShowDirsOnly | QFileDialog::DontResolveSymlinks);
 
-    targetDirectory = QFileDialog::getExistingDirectory(this, "Open Directory", "", QFileDialog::ShowDirsOnly | QFileDialog::DontResolveSymlinks);
+    if (dir.isEmpty())           // user cancelled
+        return;
+
+    // Directory mode: autoLoad() drives tail(), so the tailing timer isn't needed
+    tailingTimer->stop();
+    dirTimer->stop();
+
+    targetDirectory = dir;
+    targetFile.clear();          // makes autoLoad() pick the newest file on its first tick
+    m_pos = 0;
+    m_buffer.clear();
+    ui->logDisplay->clear();
+
     dirTimer->start();
 }
 
 void MainWindow::autoLoad()
 {
-    QDir directory(targetDirectory);
+    if (targetDirectory.isEmpty())
+        return;
 
-    // if the directory does not exist, then exit the function
+    QDir directory(targetDirectory);
     if (!directory.exists())
         return;
-    
-    // looking for files and sorting them by modification time
-    QFileInfoList fileList = directory.entryInfoList(QDir::Files, QDir::Time);
 
+    // Newest modified file comes first
+    const QFileInfoList fileList = directory.entryInfoList(QDir::Files, QDir::Time);
     if (fileList.isEmpty())
         return;
-    
-    // if the file list is not empty, then the first
-    // item will be the most recently modified file
-    QString filePath = fileList.first().absoluteFilePath();
 
-    QFile newestFile(filePath);
+    const QFileInfo &newest = fileList.first();
+    const QString newestPath = newest.absoluteFilePath();
 
-    if (!newestFile.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        QMessageBox::warning(
-            this,
-            "Error",
-            "Unable to open the selected file"
-        );
-        return;
-    }
+    if (newestPath != targetFile) {
+        const QFileInfo current(targetFile);
 
-    QTextStream in(&newestFile);
-    QString data = in.readAll();
-
-    ui->logDisplay->setPlainText(data);
-    ui->filePathLabel->setText("Current File: " + filePath);
-
-    newestFile.close();
-}
-
-// Function That'll Allow The User To Open A File
-void MainWindow::openFile()
-{
-    // Open File Selection Dialog
-    QString filePath = QFileDialog::getOpenFileName(this, "Open File", "", "Text Files (*.txt);;Log Files (*.log);;All Files (*)");
-
-    // Checks If User Cancelled
-    if (filePath.isEmpty()) { // If The Path Is Empty
-        return;
-    }
-
-    // Open Selected File
-    QFile file(filePath);
-
-    // Checks If File Can Be Opened
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        QMessageBox::warning(
-            this,
-            "Error",
-            "Unable to open the selected file."
-        );
-        return;
-    }
-
-    // Reads The File Contents
-    QTextStream in(&file);
-    QString content = in.readAll();
-
-    // Displays File Contents
-    ui->logDisplay->setPlainText(content);
-
-    // Updates Current File Path
-    ui->filePathLabel->setText("Current File: " + filePath);
-
-    // Stores Current File Information
-    currentFilePath = filePath;
-    lastFilePosition = file.pos();
-
-    // Closes File
-    file.close();
-
-    // Start File Tailing
-    tailTimer->start();
-}
-
-// Update File Function
-void MainWindow::updateFile()
-{
-    // Check If A File Is Selected
-    if (currentFilePath.isEmpty()) {
-        return;
-    }
-
-    // Open Current File
-    QFile file(currentFilePath);
-
-    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
-        return;
-    }
-
-    // Check If File Was Truncated
-    if (file.size() < lastFilePosition) {
-        lastFilePosition = 0;
-        ui->logDisplay->clear();
-    }
-
-    // Check For New Content
-    if (file.size() > lastFilePosition) {
-
-        // Move To Last Read Position
-        if (!file.seek(lastFilePosition)) {
-            return;
+        // Switch only if the other file is strictly newer, or the current one is gone.
+        // This stops two files written at the same moment from bouncing back and forth.
+        if (targetFile.isEmpty() || !current.exists()
+            || newest.lastModified() > current.lastModified()) {
+            switchToFile(newestPath);
         }
-
-        // Read New Content
-        QTextStream in(&file);
-        QString newContent = in.readAll();
-
-        // Stores Current Scroll Position
-        QScrollBar *scrollBar = ui->logDisplay->verticalScrollBar();
-        int scrollPosition = scrollBar->value();
-
-        // Adds The New Lines
-        QTextCursor cursor(ui->logDisplay->document());
-        cursor.movePosition(QTextCursor::End);
-        cursor.insertText(newContent);
-
-        // Check If Auto-Scroll Is Enabled
-        if (ui->actionAutoScroll->isChecked()) {
-            scrollBar->setValue(scrollBar->maximum());
-        }
-        else {
-            scrollBar->setValue(scrollPosition);
-        }
-        // Update Last Read Position
-        lastFilePosition = file.pos();
     }
 
-    file.close();
+    // Read whatever is new in the current file
+    tail();
 }
 
 // Function That'll Pause File Tailing
 void MainWindow::pauseTail()
 {
-    tailTimer->stop();
+    tailingTimer->stop();
 }
 
 // Function That'll Resume File Tailing
 void MainWindow::resumeTail()
 {
-    if (!currentFilePath.isEmpty()) {
-        updateFile();
-        tailTimer->start();
-    }
+    tailingTimer->start();
 }

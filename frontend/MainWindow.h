@@ -3,6 +3,8 @@
 
 #include "Highlighter.h"
 
+#include <vector>
+
 #include <QMainWindow>
 #include <QTimer>
 #include <QString>
@@ -38,13 +40,11 @@ class MainWindow : public QMainWindow {
 
         // Private Destructor
         ~MainWindow();
-
+    
         // User Interface
         Ui::MainWindow *ui;
 
         // File Operations
-        void openFile();
-
         // Auto Load Operations
         void setTargetDirectory();
         void autoLoad();
@@ -52,6 +52,7 @@ class MainWindow : public QMainWindow {
         // Auto Load
         QTimer* dirTimer;
         QString targetDirectory;
+        QString newestFile;
 
         void setTargetFile();
         void tail();
@@ -67,16 +68,14 @@ class MainWindow : public QMainWindow {
         QPointer<QPlainTextEdit> analysisWindow;
 
         // Regex
-        void applyRegex();
+        void addRegex();
+        void removeRegex();
 
         Highlighter* highlighter;
 
         // File Tailing
-        QTimer *tailTimer;
-        QString currentFilePath;
-        qint64 lastFilePosition = 0;
 
-        void updateFile();
+        void switchToFile(const QString& path);
         void pauseTail();
         void resumeTail();
 };
