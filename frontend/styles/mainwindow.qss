@@ -156,6 +156,24 @@ QPushButton#addRuleButton:pressed {
 }
 
 /*---------------------------
+Remove Rule Button 
+----------------------------*/
+QPushButton#removeRuleButton {
+    background-color: #A65378;
+    color: #FFFFFF;
+}
+
+/* When Hovering Over The Button */
+QPushButton#removeRuleButton:hover {
+    background-color: #B96B8D;
+}
+
+/* When Pressing The Button */
+QPushButton#removeRuleButton:pressed {
+    background-color: #8C4062;
+}
+
+/*---------------------------
 File Path Label
 ----------------------------*/
 QLabel#filePathLabel {
@@ -231,47 +249,6 @@ QLineEdit:hover {
 QLineEdit:focus {
     border-color: #A65378;
 }
-
-
-/*---------------------------
-Combo Box Dropdown
-----------------------------*/
-QComboBox {
-    background-color: #FFFAFC;
-    color: #38272F;
-    border: 1px solid #DCC0CE;
-    border-radius: 8px;
-    padding: 8px;
-    padding-right: 28px;
-    min-height: 20px;
-}
-
-QComboBox:hover {
-    border-color: #B96B8D;
-}
-
-QComboBox:focus {
-    border-color: #A65378;
-}
-
-QComboBox::drop-down {
-    subcontrol-origin: padding;
-    subcontrol-position: center right;
-    width: 26px;
-    border: none;
-}
-
-QComboBox::down-arrow {
-    image: url(frontend/styles/icons/chevron_arrow.svg);
-    width: 16px;
-    height: 16px;
-}
-
-QComboBox QAbstractItemView {
-    background-color: #FFFAFC;
-    color: #38272F;
-}
-
 
 /*---------------------------
 Active Rules Table
