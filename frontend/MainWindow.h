@@ -16,54 +16,69 @@ namespace Ui {
 class MainWindow : public QMainWindow {
     Q_OBJECT
 
-public:
-    // Constructor
-    explicit MainWindow(QWidget *parent = nullptr);
+    public:
+        // Retrieves Singleton Instance
+        static MainWindow& getInstance();
 
-    // Destructor
-    ~MainWindow();
+        // Destroy Singleton Instance
+        static void destroyInstance();
 
-private:
-    // User Interface
-    Ui::MainWindow *ui;
+        // Prevents Copying
+        MainWindow(const MainWindow&) = delete;
 
-    // File Operations
-    void openFile();
+        // Prevents Copy Assignment
+        MainWindow& operator=(const MainWindow&) = delete;
 
-    // Auto Load Operations
-    void setTargetDirectory();
-    void autoLoad();
+    private:
+        // Singleton Instance
+        static MainWindow* instance;
 
-    // Auto Load
-    QTimer* dirTimer;
-    QString targetDirectory;
+        // Private Constructor
+        explicit MainWindow(QWidget *parent = nullptr);
 
-    void setTargetFile();
-    void tail();
+        // Private Destructor
+        ~MainWindow();
 
-    QTimer* tailingTimer;
-    QString targetFile;
-    qint64 m_pos = 0;
-    QByteArray m_buffer;
+        // User Interface
+        Ui::MainWindow *ui;
 
-    // Text Capture
-    void captureText();
+        // File Operations
+        void openFile();
 
-    QPointer<QPlainTextEdit> analysisWindow;
+        // Auto Load Operations
+        void setTargetDirectory();
+        void autoLoad();
 
-    // Regex
-    void applyRegex();
+        // Auto Load
+        QTimer* dirTimer;
+        QString targetDirectory;
 
-    Highlighter* highlighter;
+        void setTargetFile();
+        void tail();
 
-    // File Tailing
-    QTimer *tailTimer;
-    QString currentFilePath;
-    qint64 lastFilePosition = 0;
+        QTimer* tailingTimer;
+        QString targetFile;
+        qint64 m_pos = 0;
+        QByteArray m_buffer;
 
-    void updateFile();
-    void pauseTail();
-    void resumeTail();
+        // Text Capture
+        void captureText();
+
+        QPointer<QPlainTextEdit> analysisWindow;
+
+        // Regex
+        void applyRegex();
+
+        Highlighter* highlighter;
+
+        // File Tailing
+        QTimer *tailTimer;
+        QString currentFilePath;
+        qint64 lastFilePosition = 0;
+
+        void updateFile();
+        void pauseTail();
+        void resumeTail();
 };
 
 #endif

@@ -17,6 +17,24 @@
 #include <QRegularExpression>
 #include <QRegularExpressionMatch>
 
+// Initialize Singleton Pointer
+MainWindow* MainWindow::instance = nullptr;
+
+// Retrieves Singleton Instance
+MainWindow& MainWindow::getInstance(){
+    if (instance == nullptr) { // If NULL/Doesn't Exist
+        instance = new MainWindow(); // Creates A New Instance
+    }
+
+    return *instance; // Returns A Reference To The Instance
+}
+
+// Destroys Singleton Instance
+void MainWindow::destroyInstance(){
+    delete instance; // Deletes Instance
+    instance = nullptr; // Sets Pointer To NULL
+}
+
 // Constructor
 MainWindow::MainWindow(QWidget *parent)
     : QMainWindow(parent),
