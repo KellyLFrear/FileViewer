@@ -26,8 +26,16 @@ int main(int argc, char *argv[])
         qWarning() << "Error: Unable To Load Stylesheet.";
     }
 
-    MainWindow window;
+    // Retrieves Singleton Instance
+    MainWindow& window = MainWindow::getInstance();
     window.show();
 
-    return app.exec();
+    // Runs Application And Stores It's Exit Code
+    int result = app.exec();
+
+    // Destroys Singleton Instance Before QApplication
+    MainWindow::destroyInstance();
+
+    // Returns The Exit Code
+    return result;
 }
