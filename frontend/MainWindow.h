@@ -18,52 +18,66 @@ namespace Ui {
 class MainWindow : public QMainWindow {
     Q_OBJECT
 
-public:
-    // Constructor
-    explicit MainWindow(QWidget *parent = nullptr);
+    public:
+        // Retrieves Singleton Instance
+        static MainWindow& getInstance();
 
-    // Destructor
-    ~MainWindow();
+        // Destroy Singleton Instance
+        static void destroyInstance();
 
-private:
-    // User Interface
-    Ui::MainWindow *ui;
+        // Prevents Copying
+        MainWindow(const MainWindow&) = delete;
 
-    // File Operations
+        // Prevents Copy Assignment
+        MainWindow& operator=(const MainWindow&) = delete;
 
-    // Auto Load Operations
-    void setTargetDirectory();
-    void autoLoad();
+    private:
+        // Singleton Instance
+        static MainWindow* instance;
 
-    // Auto Load
-    QTimer* dirTimer;
-    QString targetDirectory;
-    QString newestFile;
+        // Private Constructor
+        explicit MainWindow(QWidget *parent = nullptr);
 
-    void setTargetFile();
-    void tail();
+        // Private Destructor
+        ~MainWindow();
+    
+        // User Interface
+        Ui::MainWindow *ui;
 
-    QTimer* tailingTimer;
-    QString targetFile;
-    qint64 m_pos = 0;
-    QByteArray m_buffer;
+        // File Operations
+        // Auto Load Operations
+        void setTargetDirectory();
+        void autoLoad();
 
-    // Text Capture
-    void captureText();
+        // Auto Load
+        QTimer* dirTimer;
+        QString targetDirectory;
+        QString newestFile;
 
-    QPointer<QPlainTextEdit> analysisWindow;
+        void setTargetFile();
+        void tail();
 
-    // Regex
-    void addRegex();
-    void removeRegex();
+        QTimer* tailingTimer;
+        QString targetFile;
+        qint64 m_pos = 0;
+        QByteArray m_buffer;
 
-    Highlighter* highlighter;
+        // Text Capture
+        void captureText();
 
-    // File Tailing
+        QPointer<QPlainTextEdit> analysisWindow;
 
-    void switchToFile(const QString& path);
-    void pauseTail();
-    void resumeTail();
+        // Regex
+        void addRegex();
+        void removeRegex();
+
+        Highlighter* highlighter;
+
+        // File Tailing
+
+        void switchToFile(const QString& path);
+        void pauseTail();
+        void resumeTail();
 };
 
 #endif
