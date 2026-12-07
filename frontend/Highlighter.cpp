@@ -1,10 +1,25 @@
 #include "Highlighter.h"
+#include "decorators/BasicTextFormat.h"
+#include "decorators/BackgroundDecorator.h"
+#include "decorators/ForegroundDecorator.h"
+#include "decorators/BoldDecorator.h"
 
 Highlighter::Highlighter(QTextDocument* parent) : QSyntaxHighlighter(parent)
 {
-    defaultFormat.setBackground(QColor(255, 230, 0)); // yellow highlight
-    defaultFormat.setForeground(Qt::black);
-    defaultFormat.setFontWeight(QFont::Bold);
+    // Creates The Basic Text Format
+    BasicTextFormat basic;
+
+    // Adds Yellow Background Color
+    BackgroundDecorator background(&basic, QColor(255, 230, 0));
+
+    // Adds Black Foreground Color
+    ForegroundDecorator foreground(&background, Qt::black);
+
+    // Adds Bold Formatting
+    BoldDecorator bold(&foreground);
+
+    // Retrieves The Final Decorated Text Format
+    defaultFormat = bold.getFormat();
 }
 
 bool Highlighter::addPattern(const QString& regex)
