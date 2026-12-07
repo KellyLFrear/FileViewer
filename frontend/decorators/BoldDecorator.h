@@ -11,7 +11,7 @@ class BoldDecorator : public FormatDecorator {
         explicit BoldDecorator(TextFormat* format) : FormatDecorator(format) {}
 
         // Adds Bold To The Existing Text Format
-         QTextCharFormat getFormat() override {
+        QTextCharFormat getFormat() override {
             QTextCharFormat format = FormatDecorator::getFormat();
             format.setFontWeight(QFont::Bold);
             return format;
