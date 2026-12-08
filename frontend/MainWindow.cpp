@@ -1,5 +1,6 @@
 #include "MainWindow.h"
 #include "ui_MainWindow.h"
+#include "StaticFactory.h"
 
 #include <QHeaderView>
 #include <QFileDialog>
@@ -68,7 +69,7 @@ MainWindow::MainWindow(QWidget *parent)
     );
 
     // Initializing highlighter
-    highlighter = new Highlighter(ui->logDisplay->document());
+    highlighter = qobject_cast<Highlighter*>(StaticFactory::makeHighlighter(ui->logDisplay->document()));
 
     // Connect Exit Action
     connect(ui->actionExit2, &QAction::triggered,

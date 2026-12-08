@@ -9,10 +9,11 @@
 #ifndef UI_MAINWINDOW_H
 #define UI_MAINWINDOW_H
 
+#include "C:\\Users\\neura\\Documents\\GitHub\\FileViewer\\frontend\\Command.h"
+
 #include <QtCore/QVariant>
 #include <QtGui/QAction>
 #include <QtWidgets/QApplication>
-#include <QtWidgets/QComboBox>
 #include <QtWidgets/QDockWidget>
 #include <QtWidgets/QHBoxLayout>
 #include <QtWidgets/QHeaderView>
@@ -59,14 +60,11 @@ public:
     QVBoxLayout *verticalLayout_2;
     QLabel *regexPatternLabel;
     QLineEdit *regexPatternInput;
-    QLabel *regexActionLabel;
-    QComboBox *regexActionComboBox;
+    QHBoxLayout *horizontalLayout_4;
     QPushButton *addRuleButton;
+    QPushButton *removeRuleButton;
     QLabel *activeRulesLabel;
     QTableWidget *regexRulesTable;
-    QHBoxLayout *horizontalLayout_2;
-    QPushButton *editRuleButton;
-    QPushButton *removeRuleButton;
 
     void setupUi(QMainWindow *MainWindow)
     {
@@ -149,22 +147,20 @@ public:
 
         verticalLayout_2->addWidget(regexPatternInput);
 
-        regexActionLabel = new QLabel(dockWidgetContents);
-        regexActionLabel->setObjectName("regexActionLabel");
-
-        verticalLayout_2->addWidget(regexActionLabel);
-
-        regexActionComboBox = new QComboBox(dockWidgetContents);
-        regexActionComboBox->addItem(QString());
-        regexActionComboBox->addItem(QString());
-        regexActionComboBox->setObjectName("regexActionComboBox");
-
-        verticalLayout_2->addWidget(regexActionComboBox);
-
+        horizontalLayout_4 = new QHBoxLayout();
+        horizontalLayout_4->setObjectName("horizontalLayout_4");
         addRuleButton = new QPushButton(dockWidgetContents);
         addRuleButton->setObjectName("addRuleButton");
 
-        verticalLayout_2->addWidget(addRuleButton);
+        horizontalLayout_4->addWidget(addRuleButton);
+
+        removeRuleButton = new QPushButton(dockWidgetContents);
+        removeRuleButton->setObjectName("removeRuleButton");
+
+        horizontalLayout_4->addWidget(removeRuleButton);
+
+
+        verticalLayout_2->addLayout(horizontalLayout_4);
 
         activeRulesLabel = new QLabel(dockWidgetContents);
         activeRulesLabel->setObjectName("activeRulesLabel");
@@ -185,21 +181,6 @@ public:
         regexRulesTable->verticalHeader()->setVisible(false);
 
         verticalLayout_2->addWidget(regexRulesTable);
-
-        horizontalLayout_2 = new QHBoxLayout();
-        horizontalLayout_2->setObjectName("horizontalLayout_2");
-        editRuleButton = new QPushButton(dockWidgetContents);
-        editRuleButton->setObjectName("editRuleButton");
-
-        horizontalLayout_2->addWidget(editRuleButton);
-
-        removeRuleButton = new QPushButton(dockWidgetContents);
-        removeRuleButton->setObjectName("removeRuleButton");
-
-        horizontalLayout_2->addWidget(removeRuleButton);
-
-
-        verticalLayout_2->addLayout(horizontalLayout_2);
 
         regexDockWidget->setWidget(dockWidgetContents);
         MainWindow->addDockWidget(Qt::DockWidgetArea::RightDockWidgetArea, regexDockWidget);
@@ -231,16 +212,22 @@ public:
     void retranslateUi(QMainWindow *MainWindow)
     {
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "File Viewer", nullptr));
-        actionOpenFile->setText(QCoreApplication::translate("MainWindow", "Open File", nullptr));
-        actionAutoLoad->setText(QCoreApplication::translate("MainWindow", "Auto-Load Folder", nullptr));
-        actionExit->setText(QCoreApplication::translate("MainWindow", "Exit", nullptr));
-        actionPauseTail->setText(QCoreApplication::translate("MainWindow", "Pause Tail", nullptr));
-        actionResumeTail->setText(QCoreApplication::translate("MainWindow", "Resume Tail", nullptr));
-        actionAutoScroll->setText(QCoreApplication::translate("MainWindow", "Auto-Scroll", nullptr));
-        actionRegexRules->setText(QCoreApplication::translate("MainWindow", "Regex Rules", nullptr));
-        actionCaptureText->setText(QCoreApplication::translate("MainWindow", "Capture Text", nullptr));
-        actionStopAutoLoad->setText(QCoreApplication::translate("MainWindow", "Stop Auto-Load", nullptr));
-        actionExit2->setText(QCoreApplication::translate("MainWindow", "Exit", nullptr));
+
+        MacroCommand commands;
+
+        commands.add(new SimpleCommand(actionOpenFile, &QAction::setText, QCoreApplication::translate("MainWindow", "Open File", nullptr)));
+        commands.add(new SimpleCommand(actionAutoLoad, &QAction::setText, QCoreApplication::translate("MainWindow", "Auto-Load Folder", nullptr)));
+        commands.add(new SimpleCommand(actionExit, &QAction::setText, QCoreApplication::translate("MainWindow", "Exit", nullptr)));
+        commands.add(new SimpleCommand(actionPauseTail, &QAction::setText, QCoreApplication::translate("MainWindow", "Pause Tail", nullptr)));
+        commands.add(new SimpleCommand(actionResumeTail, &QAction::setText, QCoreApplication::translate("MainWindow", "Resume Tail", nullptr)));
+        commands.add(new SimpleCommand(actionAutoScroll, &QAction::setText, QCoreApplication::translate("MainWindow", "Auto-Scroll", nullptr)));
+        commands.add(new SimpleCommand(actionRegexRules, &QAction::setText, QCoreApplication::translate("MainWindow", "Regex Rules", nullptr)));
+        commands.add(new SimpleCommand(actionCaptureText, &QAction::setText, QCoreApplication::translate("MainWindow", "Capture Text", nullptr)));
+        commands.add(new SimpleCommand(actionStopAutoLoad, &QAction::setText, QCoreApplication::translate("MainWindow", "Stop Auto-Load", nullptr)));
+        commands.add(new SimpleCommand(actionExit2, &QAction::setText, QCoreApplication::translate("MainWindow", "Exit", nullptr)));
+
+        commands.execute();
+        
         filePathLabel->setText(QCoreApplication::translate("MainWindow", "Current File: No File Selected", nullptr));
         logDisplay->setPlaceholderText(QCoreApplication::translate("MainWindow", "No File Selected", nullptr));
         menuFile->setTitle(QCoreApplication::translate("MainWindow", "File", nullptr));
@@ -251,16 +238,11 @@ public:
         regexPatternLabel->setText(QCoreApplication::translate("MainWindow", "Regex Pattern:", nullptr));
         regexPatternInput->setText(QString());
         regexPatternInput->setPlaceholderText(QCoreApplication::translate("MainWindow", "Enter Regular Expression", nullptr));
-        regexActionLabel->setText(QCoreApplication::translate("MainWindow", "Action:", nullptr));
-        regexActionComboBox->setItemText(0, QCoreApplication::translate("MainWindow", "Highlight ON", nullptr));
-        regexActionComboBox->setItemText(1, QCoreApplication::translate("MainWindow", "Highlight OFF", nullptr));
-
         addRuleButton->setText(QCoreApplication::translate("MainWindow", "Add Rule", nullptr));
+        removeRuleButton->setText(QCoreApplication::translate("MainWindow", "Remove Rule", nullptr));
         activeRulesLabel->setText(QCoreApplication::translate("MainWindow", "Active Rules:", nullptr));
         QTableWidgetItem *___qtablewidgetitem = regexRulesTable->horizontalHeaderItem(0);
         ___qtablewidgetitem->setText(QCoreApplication::translate("MainWindow", "Patterns", nullptr));
-        editRuleButton->setText(QCoreApplication::translate("MainWindow", "Edit Rule", nullptr));
-        removeRuleButton->setText(QCoreApplication::translate("MainWindow", "Remove Rule", nullptr));
     } // retranslateUi
 
 };
